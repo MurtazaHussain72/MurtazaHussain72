@@ -1,7 +1,4 @@
-from pathlib import Path
-import pypandoc
-
-readme = r'''<div align="center">
+<div align="center">
 
 # Hi, I'm Murtaza Hussain 👋
 
@@ -127,7 +124,3 @@ I'm always open to connecting with fellow learners, analysts, and professionals,
 **Thanks for visiting my profile!** ⭐
 
 </div>
-'''
-output = "/mnt/data/README.md"
-pypandoc.convert_text(readme, "md", format="md", outputfile=output, extra_args=["--standalone"])
-print(f"Created: {output}")
