@@ -10,7 +10,6 @@
 <p>
   <a href="https://github.com/MurtazaHussain72"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/murtuza-hussain-387b2b27a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:murtazahussain20031009@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=MurtazaHussain72&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
@@ -151,7 +150,6 @@ I'm open to connecting with data professionals, fellow learners, and people work
 <div align="center">
 
 <a href="https://www.linkedin.com/in/murtuza-hussain-387b2b27a/"><img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-<a href="mailto:murtazahussain20031009@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/MurtazaHussain72?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/></a>
 
 **Thanks for visiting my profile! ⭐**
