@@ -112,22 +112,6 @@ A structured, hands-on learning repository for building skills relevant to Data 
 
 ---
 
-## 📊 GitHub Overview
-
-<div align="center">
-
-<a href="https://github.com/MurtazaHussain72">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=MurtazaHussain72&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/MurtazaHussain72">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MurtazaHussain72&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</a>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=MurtazaHussain72&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MurtazaHussain72&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph"/>
-
-</div>
 
 ---
 
