@@ -84,17 +84,17 @@ An exploratory analysis of hotel booking data, focused on cancellation behaviour
 </td>
 <td width="50%" valign="top">
 
-### 💳 UPI Transactions Analytics
+### 🛍️ UK Retail RFM & Churn Analysis
 
-**Tools:** Python · Pandas · NumPy · MySQL
+**Tools:** Python · Pandas · Scikit-learn
 
-An end-to-end exploratory analytics project using a supplied transaction workbook.
+A customer analytics project focused on understanding purchasing behaviour and exploring customer segmentation and churn-related patterns.
 
-- 20,000 transaction records across 20 columns.
-- Analyses transaction status, cities, banks, merchants, and payment methods.
-- Includes data-quality checks, SQL analysis, and documented limitations.
+- RFM (Recency, Frequency, Monetary) analysis.
+- Customer segmentation and behavioural exploration.
+- Churn-related analytical concepts.
 
-[**↗ View Project**](https://github.com/MurtazaHussain72/UPI-transactions)
+[**↗ View Project**](https://github.com/MurtazaHussain72/uk-retail-rfm-churn)
 
 </td>
 </tr>
