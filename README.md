@@ -3,7 +3,7 @@
 <!-- ===================== HERO ===================== -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:172554,100:2563EB&height=220&section=header&text=Murtaza%20Hussain&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20BUSINESS%20INTELLIGENCE%20%7C%20REPORTING&descSize=15&descAlignY=60&animation=fadeIn" alt="Murtaza Hussain profile banner"/>
 
-<a href="https://github.com/MurtazaHussain72">
+<a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=60A5FA&center=true&vCenter=true&width=650&lines=Turning+data+into+meaningful+insights.;Building+dashboards+that+answer+questions.;Learning%2C+analysing%2C+and+building+every+day." alt="Typing introduction"/>
 </a>
 
@@ -27,7 +27,7 @@ I enjoy exploring datasets, asking business questions, finding patterns, and tur
 
 - 📊 Interested in Data Analytics, BI, MIS, and Reporting.
 - 🐍 Working with Python, Pandas, NumPy, and SQL.
-- 📈 Building interactive dashboards with Power BI and Tableau.
+- 📈 Building analytical reports and interactive dashboards.
 - 🗄️ Practising data analysis, database querying, and data storytelling.
 - 🌱 Continuously learning through hands-on projects and consistent practice.
 
@@ -70,71 +70,46 @@ I enjoy exploring datasets, asking business questions, finding patterns, and tur
 <tr>
 <td width="50%" valign="top">
 
-### 🏨 Hotel Booking Cancellation Analysis
+### 🏨 Hotel Booking Analysis
 
-**Focus:** Hotel booking behaviour and cancellation trends.
+**Tools:** Python · Pandas · NumPy · Matplotlib
 
-- Data exploration and cleaning.
-- Cancellation pattern analysis.
-- Business-focused insights and visualisation.
+An exploratory analysis of hotel booking data, focused on cancellation behaviour, revenue patterns, and customer trends.
 
-[**↗ Explore Repository**](https://github.com/MurtazaHussain72/hotel-booking-cancellation-analysis)
+- Analysed 119,390 original booking records.
+- Cleaned dataset contains 87,396 records.
+- Explored booking channels, lead time, deposits, guest behaviour, and seasonality.
 
-</td>
-<td width="50%" valign="top">
-
-### 🏠 House Pricing Analysis
-
-**Tools:** Power BI · BigQuery · DAX
-
-- Interactive housing analysis dashboard.
-- Business-friendly visualisation.
-- Exploration of pricing trends and patterns.
-
-[**↗ Explore Repository**](https://github.com/MurtazaHussain72/house-pricing-powerbi)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛍️ UK Retail RFM & Churn Analysis
-
-**Tools:** Python · Pandas · Scikit-learn
-
-- Customer behaviour analysis.
-- RFM segmentation concepts.
-- Churn-related analytical exploration.
-
-[**↗ Explore Repository**](https://github.com/MurtazaHussain72/uk-retail-rfm-churn)
+[**↗ View Project**](https://github.com/MurtazaHussain72/hotel-booking-analysis)
 
 </td>
 <td width="50%" valign="top">
 
-### 🌍 World Airport Network Analysis
+### 💳 UPI Transactions Analytics
 
-**Tools:** MySQL · SQL · Power BI
+**Tools:** Python · Pandas · NumPy · MySQL
 
-- Analysis of a global airport network dataset.
-- Airport connectivity and network classification.
-- Geographic and country-level exploration.
+An end-to-end exploratory analytics project using a supplied transaction workbook.
 
-[**↗ Explore All Repositories**](https://github.com/MurtazaHussain72?tab=repositories)
+- 20,000 transaction records across 20 columns.
+- Analyses transaction status, cities, banks, merchants, and payment methods.
+- Includes data-quality checks, SQL analysis, and documented limitations.
+
+[**↗ View Project**](https://github.com/MurtazaHussain72/UPI-transactions)
 
 </td>
 </tr>
 </table>
 
-### More Analytics Practice
+## 📚 Learning & Practice
 
-| Project / Topic | Focus |
-|---|---|
-| Retail Sales Analysis | Revenue, profit, products, categories, and inventory |
-| Crypto Market Overview | Cryptocurrency metrics and market visualisation |
-| Crime Data Visualisation | Exploring crime patterns and trends |
-| Movie Analytics | Exploring movie-related data |
+### Data Analytics Roadmap
 
-[![Browse repositories](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MurtazaHussain72?tab=repositories)
+A structured, hands-on learning repository for building skills relevant to Data Analyst, BI Analyst, MIS, Reporting, and Operations Analyst roles.
+
+**Topics:** Excel · SQL · Statistics · Python · Pandas · EDA · Business Analytics · Power BI · Data Visualisation · Portfolio Development
+
+[![Explore the roadmap](https://img.shields.io/badge/EXPLORE_DATA_ANALYTICS_ROADMAP-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MurtazaHussain72/data-analytics-roadmap)
 
 ---
 
@@ -177,6 +152,7 @@ I'm open to connecting with data professionals, fellow learners, and people work
 
 <a href="https://www.linkedin.com/in/murtuza-hussain-387b2b27a/"><img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
 <a href="mailto:murtazahussain20031009@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/MurtazaHussain72?tab=repositories"><img src="https://img.shields.io/badge/All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/></a>
 
 **Thanks for visiting my profile! ⭐**
 
